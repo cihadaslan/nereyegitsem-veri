@@ -1,0 +1,209 @@
+{
+  "surum": 1,
+  "hafta": "2026-12-12",
+  "baslik": "12–20 Aralık",
+  "guncellendi": "2026-12-11",
+  "not": "Tarihler ve programlar değişebilir; gitmeden mekanın sitesinden kontrol et.",
+  "ogeler": [
+    {
+      "id": "2026-12-yoko-ono-ssm",
+      "tur": "sergi",
+      "ad": "Yoko Ono: İçses ve İçyapı",
+      "yer": "Sakıp Sabancı Müzesi",
+      "ilce": "Sarıyer, Emirgan",
+      "tarih": "27 Aralık'a kadar",
+      "bitis": "2026-12-27",
+      "aciklama": "Yoko Ono'nun katılımcı işleri ve talimat eserleri. Kapanmadan önceki son iki hafta; hafta içi sabah sakin olur, sonra Emirgan sahilinde bir kahve.",
+      "deneyim_id": "sakip-sabanci-muzesi",
+      "one_cikan": true
+    },
+    {
+      "id": "2026-12-frank-bowling-pera",
+      "tur": "sergi",
+      "ad": "Frank Bowling: Yaratım ve Yıkım",
+      "yer": "Pera Müzesi",
+      "ilce": "Beyoğlu, Tepebaşı",
+      "tarih": "31 Ocak'a kadar",
+      "bitis": "2027-01-31",
+      "aciklama": "Britanyalı ressam Frank Bowling'in büyük ölçekli soyut tuvalleri; Francis Bacon ve Victor Willing'in işleriyle birlikte.",
+      "deneyim_id": "pera-muzesi"
+    },
+    {
+      "id": "2026-12-kora-arter",
+      "tur": "sergi",
+      "ad": "Jawshing Arthur Liou: Kora",
+      "yer": "Arter",
+      "ilce": "Beyoğlu, Dolapdere",
+      "tarih": "17 Aralık'ta açılıyor",
+      "baslangic": "2026-12-17",
+      "bitis": "2027-03-31",
+      "aciklama": "Tibet'te kutsal dağ etrafındaki hac yürüyüşünü konu alan sürükleyici video yerleştirmesi. Arter'de aynı anda 'Yapım Aşamasında: II. Bölüm' de var.",
+      "deneyim_id": "arter",
+      "one_cikan": true
+    },
+    {
+      "id": "2026-12-anselm-reyle-dirimart",
+      "tur": "sergi",
+      "ad": "Anselm Reyle: The Imaginary",
+      "yer": "Dirimart Dolapdere",
+      "ilce": "Beyoğlu, Dolapdere",
+      "tarih": "17 Aralık – 24 Ocak",
+      "baslangic": "2026-12-17",
+      "bitis": "2027-01-24",
+      "aciklama": "Alman sanatçının parlak renkli, folyolu ve neon işleri. Arter'e iki dakika yürüme; ikisini aynı öğleden sonraya sığdır.",
+      "deneyim_id": "dirimart"
+    },
+    {
+      "id": "2026-12-istanbul-modern",
+      "tur": "sergi",
+      "ad": "Akıp Giden Şehir ve Manuel Çıtak",
+      "yer": "İstanbul Modern",
+      "ilce": "Beyoğlu, Karaköy",
+      "tarih": "Mayıs–Haziran'a kadar",
+      "bitis": "2027-05-23",
+      "aciklama": "Hoca Ali Rıza'dan bugüne İstanbul'u resmeden sanatçılar ve Manuel Çıtak'ın 'Kendine Ait Bir Ada' fotoğrafları. Çıkışta Galataport'ta yürüyüş.",
+      "deneyim_id": "istanbul-modern"
+    },
+    {
+      "id": "2026-12-seyahat-sanati-mesher",
+      "tur": "sergi",
+      "ad": "Seyahat Sanatı",
+      "yer": "Meşher",
+      "ilce": "Beyoğlu, İstiklal",
+      "tarih": "23 Mayıs'a kadar",
+      "bitis": "2027-05-23",
+      "aciklama": "Sadberk Hanım ve Ömer Koç koleksiyonlarından yolculuk eşyaları, haritalar ve seyyah anlatıları. Ücretsiz.",
+      "deneyim_id": "mesher"
+    },
+    {
+      "id": "2026-12-olivo-barbieri-borusan",
+      "tur": "sergi",
+      "ad": "Olivo Barbieri: Zaman Mekan Geometri",
+      "yer": "Borusan Contemporary (Perili Köşk)",
+      "ilce": "Sarıyer, Rumelihisarı",
+      "tarih": "Yalnızca hafta sonları",
+      "bitis": "2027-08-15",
+      "aciklama": "İtalyan fotoğrafçının şehirleri minyatür gibi gösteren fotoğrafları; Perili Köşk'ün terasından Boğaz manzarası bonus.",
+      "deneyim_id": "borusan-contemporary"
+    },
+    {
+      "id": "2026-12-kalhor-erzincan",
+      "tur": "konser",
+      "ad": "Kayhan Kalhor & Erdal Erzincan",
+      "yer": "Harbiye Oditoryumu",
+      "ilce": "Şişli, Harbiye",
+      "tarih": "17 Aralık, 21:00",
+      "baslangic": "2026-12-17",
+      "bitis": "2026-12-17",
+      "aciklama": "Kemençe ve bağlamanın usta ikilisi; doğaçlamaya dayalı, dinginlik veren bir akşam. Biletler hızlı tükenir.",
+      "one_cikan": true
+    },
+    {
+      "id": "2026-12-seb-i-arus",
+      "tur": "konser",
+      "ad": "Şeb-i Arûs Semâ Mukâbelesi",
+      "yer": "AKM Türk Telekom Opera Salonu",
+      "ilce": "Beyoğlu, Taksim",
+      "tarih": "15 Aralık, 20:00",
+      "baslangic": "2026-12-15",
+      "bitis": "2026-12-15",
+      "aciklama": "Mevlânâ'nın vuslat yıldönümüne özel semâ töreni; yılın yalnızca bu haftasında yapılan anlamlı bir gece."
+    },
+    {
+      "id": "2026-12-crr-senfoni",
+      "tur": "konser",
+      "ad": "CRR Senfoni Orkestrası: Shiyeon Sung & Jacopo Taddei",
+      "yer": "Cemal Reşit Rey Konser Salonu",
+      "ilce": "Şişli, Harbiye",
+      "tarih": "15 Aralık, 20:00",
+      "baslangic": "2026-12-15",
+      "bitis": "2026-12-15",
+      "aciklama": "Güney Koreli şef Shiyeon Sung yönetiminde, İtalyan saksofon virtüözü Jacopo Taddei solist."
+    },
+    {
+      "id": "2026-12-idso-akm",
+      "tur": "konser",
+      "ad": "İstanbul Devlet Senfoni Orkestrası",
+      "yer": "AKM Türk Telekom Opera Salonu",
+      "ilce": "Beyoğlu, Taksim",
+      "tarih": "18 Aralık, 20:00",
+      "baslangic": "2026-12-18",
+      "bitis": "2026-12-18",
+      "aciklama": "Yenilenen AKM'nin büyük salonunda senfonik bir akşam; öncesinde Taksim'de erken bir yemek."
+    },
+    {
+      "id": "2026-12-lumina-noel",
+      "tur": "konser",
+      "ad": "Lumina Noel Konseri",
+      "yer": "Ermeni Katolik Patrikhanesi",
+      "ilce": "Beyoğlu",
+      "tarih": "18 Aralık, 18:00",
+      "baslangic": "2026-12-18",
+      "bitis": "2026-12-18",
+      "aciklama": "Tarihi bir kilise atmosferinde Noel ilahileri; yılbaşı haftasına zarif bir giriş."
+    },
+    {
+      "id": "2026-12-triggerfinger",
+      "tur": "konser",
+      "ad": "Triggerfinger & The Ringo Jets",
+      "yer": "Zorlu PSM %100 Studio",
+      "ilce": "Beşiktaş, Zincirlikuyu",
+      "tarih": "18 Aralık, 21:30",
+      "baslangic": "2026-12-18",
+      "bitis": "2026-12-18",
+      "aciklama": "Belçikalı rock üçlüsü ve İstanbul'un garaj rock grubu aynı gecede; canlı bir cuma öncesi perşembe.",
+      "deneyim_id": "zorlu-performans-sanatlari-merkezi"
+    },
+    {
+      "id": "2026-12-il-gattopardo",
+      "tur": "yeni_mekan",
+      "ad": "Il Gattopardo",
+      "yer": "Il Gattopardo Galataport",
+      "ilce": "Beyoğlu, Karaköy",
+      "tarih": "Yeni açıldı",
+      "bitis": "2027-01-31",
+      "aciklama": "Londra ve Dubai'den sonra İstanbul'a gelen İtalyan restoranı; Galataport'ta deniz kenarında şık bir akşam yemeği.",
+      "one_cikan": true
+    },
+    {
+      "id": "2026-12-arogan",
+      "tur": "yeni_mekan",
+      "ad": "Arogan",
+      "yer": "Arogan Tarabya",
+      "ilce": "Sarıyer, Tarabya",
+      "tarih": "Yeni açıldı",
+      "bitis": "2027-01-31",
+      "aciklama": "Şef Burak Zafer Sırmaçekici'nin modern Anadolu mutfağı; Boğaz'ın kuzeyinde sakin ve iddialı bir menü."
+    },
+    {
+      "id": "2026-12-banca-unione",
+      "tur": "yeni_mekan",
+      "ad": "Banca Unione",
+      "yer": "Banca Unione Karaköy",
+      "ilce": "Beyoğlu, Karaköy",
+      "tarih": "Yeni açıldı",
+      "bitis": "2027-01-31",
+      "aciklama": "1905 yapımı eski banka binasında Türk ve İtalyan mutfağı; yüksek tavanlar ve Bankalar Caddesi atmosferi."
+    },
+    {
+      "id": "2026-12-tone-ruz",
+      "tur": "yeni_mekan",
+      "ad": "Tone",
+      "yer": "Tone RUZ Hotels",
+      "ilce": "Beyoğlu, Asmalımescit",
+      "tarih": "Yeni açıldı",
+      "bitis": "2027-01-31",
+      "aciklama": "RUZ Hotels'in çatısında restoran ve bar; Haliç ve Tarihi Yarımada manzarasıyla gün batımı kadehi."
+    },
+    {
+      "id": "2026-12-kanti",
+      "tur": "yeni_mekan",
+      "ad": "Kanti",
+      "yer": "Kanti Yeniköy",
+      "ilce": "Sarıyer, Yeniköy",
+      "tarih": "Yeni açıldı",
+      "bitis": "2027-01-31",
+      "aciklama": "Gündüz kafe, akşam kokteyl; Yeniköy sahilinde gün boyu oturulacak yeni bir adres."
+    }
+  ]
+}
