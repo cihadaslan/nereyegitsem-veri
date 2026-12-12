@@ -8,7 +8,7 @@
 
 | Dosya / File | İçerik / Contents |
 |---|---|
-| `haftanin-seckisi.json` | Haftanın seçkisi: sergiler, konserler, yeni açılan yerler / Weekly picks: exhibitions, concerts, new openings |
+| `haftanin-seckisi.json` | Haftanın seçkisi: sergiler, konserler, yeni açılan yerler, sezon açılışları / Weekly picks: exhibitions, concerts, new openings, season openings |
 
 ### `haftanin-seckisi.json`
 
@@ -21,7 +21,7 @@
   "not": "…",
   "ogeler": [{
     "id": "2026-12-…",        // benzersiz / unique
-    "tur": "sergi | konser | yeni_mekan | etkinlik",
+    "tur": "sergi | konser | yeni_mekan | sezon | etkinlik",
     "ad": "…", "yer": "mekan adı / venue", "ilce": "…",
     "tarih": "okunur tarih / readable date",
     "baslangic": "YYYY-AA-GG", // isteğe bağlı / optional
